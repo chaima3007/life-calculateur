@@ -1,0 +1,19 @@
+{
+  "name": "life-calculator",
+  "version": "1.0.0",
+  "description": "Mini projet pour calculer l'âge et la durée de vie",
+  "main": "src/lifeCalculator.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
